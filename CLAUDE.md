@@ -3,8 +3,8 @@
 ## プロジェクト概要
 静岡県富士宮市のパラグライダークラブ「とんぼクラブ」主催、第33回 2026年度とんぼカップ
 （2026年11月7日(土)、予備日11月8日(日)、猪之頭フライトパーク）の公式サイト。
-GitHub Pagesで公開中：`https://kmrism.github.io/tombocup/`
-リポジトリ：`https://github.com/kmrism/tombocup`
+GitHub Pagesで公開中：`https://tonboclub.github.io/tombocup/`
+リポジトリ：`https://github.com/tonboclub/tombocup`（2026-12-07 に kmrism/tombocup から tonboclub へ移譲。kmrism は共同編集者。旧URL `kmrism.github.io/tombocup/` は kmrism/tombocup の転送ページで新URLへ移す）
 
 ## 環境
 - Windows。PowerShellでは `git` コマンドが認識されないことがあるため、git操作は **Git Bash** で行う
@@ -153,7 +153,7 @@ GitHub Pagesで公開中：`https://kmrism.github.io/tombocup/`
   git commit -m "変更内容"
   git push
   ```
-- 数分後に `https://kmrism.github.io/tombocup/` に反映される
+- 数分後に `https://tonboclub.github.io/tombocup/` に反映される
 
 ## 応答スタイル
 - やり取りは日本語。簡潔に、変更点を箇条書きで示す
