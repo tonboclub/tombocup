@@ -109,11 +109,11 @@ GitHub Pagesで公開中：`https://tonboclub.github.io/tombocup/`
 ## エントリー受付（Apps Script ＋ スプレッドシート）
 - フォームは `<form method="post">` で Apps Script ウェブアプリ（`https://script.google.com/macros/s/AKfycbzwUwkTLeioRIYcU0tqgpwgegOZBpx53AmjUI_Xiqis3rZGtdmtErQfzK-XOcpihmE/exec`）へ送信
 - **Google アカウント**：とんぼカップ・会員管理のファイルと Apps Script は **tonboclub2222@gmail.com** のもの（2026-12-07 に kimura.ath.cx からコピーで移行）。
-  置き場所は tonboclub2222 のマイドライブ「とんぼクラブ」›「とんぼカップ」／「会員管理」。kimura.ath.cx は「とんぼクラブ」フォルダの編集者。
+  置き場所は tonboclub2222 のマイドライブ直下の「とんぼカップ」／「会員管理」フォルダ（2026-12-09 に親の「とんぼクラブ」フォルダは削除）。kimura.ath.cx は2つのフォルダそれぞれの編集者（親フォルダを消すと受け継いだ権限も消えるので注意）。
   受付表 ID `1fb8wYpfalcTexNNVwZQWIP9z_x1jQlZuvkHOjTShxbE`、Apps Script ID `1sEm4696GasfdzuclHftopZE3NpwrTWd9uL44PAT5CrmPriM7bJ6Y2uF5`（エディタは `script.google.com/u/2/...` = tonboclub2222 でログインして開く）。
   kimura.ath.cx 側の旧ファイル・旧ウェブアプリ（`AKfycbwO2dHc…`）は控えとして残っているが使わない。管理者通知（`NOTIFY_TO`）とメール送信元も tonboclub2222
   「とんぼカップ2026 参加者一覧 共有用」（`1Pizxxi6Ay0oG9vqmEY0eF_XIJhogjH6-ETCZ7YSWyas`、リンクを知っている人が閲覧可）は受付表の参加者一覧を IMPORTRANGE＋CHOOSECOLS で読むだけ。元はコピー禁止だったので作り直した
-- 書き込み先：Googleスプレッドシート「2026 参加者管理 得点申告表 受付表」（tonboclub2222 のドライブ「とんぼクラブ › とんぼカップ」）の `参加者一覧`。
+- 書き込み先：Googleスプレッドシート「2026 参加者管理 得点申告表 受付表」（tonboclub2222 のドライブ「とんぼカップ」）の `参加者一覧`。
   1申込＝1行（名前が空の最初の行）を**値で**書き込む。手動の修正・加筆も `参加者一覧` で直接行う（`Sheet1` は廃止・削除済み）。
   列：E No. / F 申込日時（「9月22日」改行「14:44」の文字列） / G・H クラブ員・ビジター◯ / I 名前 / J フリガナ … AB LT24（郵便番号は保存しない）。`受付用` などは `参加者一覧` を参照している
 - `ログ集計用` の C 列（名前の右）には、参加者一覧のフリガナから作ったローマ字「名 姓」（ヘボン式・長音省略）を GAS が書き込む。
